@@ -3,7 +3,7 @@
 
 Email Me 👉 ✉️ **akshu4112005@gmail.com** For Collaboration/Project or Anything Else. 😊😊
 
-- 🔭 **I’m currently working on:** WeatherGpt/API Integration
+- 🔭 **I’m currently working on:** SIEM Project
 - 🌱 **I’m currently learning:** DSA in C++ and JS
 - 👯 **I’m looking to collaborate on:** Web Development Projects
 - 🤔 **I’m looking for help with:** WeatherGpt
